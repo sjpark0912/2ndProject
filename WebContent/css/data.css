@@ -1,0 +1,48 @@
+
+
+.dot-items{
+    margin-top : 40px;
+    margin-right : 40px;
+    margin-left : 5px;
+}
+
+.keyword-items {
+    text-align: center;
+}
+
+.liquidFillGaugeText { font-family: Helvetica; font-weight: bold; }
+#ul1,#ul2,#ul3,#ul4{
+    display : none;
+}
+
+.keyword-items {
+    display: none;
+    width : 200px;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+#red{
+    background-image: url("../img/dot01.png");
+}
+#yellow{
+    background-image: url("../img/dot02.png");
+}
+#green{
+    background-image: url("../img/dot03.png");
+}
+#blue{
+    background-image: url("../img/dot04.png");
+}
+
+
+
+
+
+ul {
+    color : black;
+}
+.dot-items:hover #yellow{ display: block; }
+.dot-items:hover #green{ display: block; }
+.dot-items:hover #blue{ display: block; }
+.dot-items:hover #red{ display: block; }
